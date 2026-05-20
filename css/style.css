@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('/assets/imgBg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card {
+    transition: 0.4s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.btn-warning {
+    font-weight: bold;
+}
+
+.footer-wrap {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer {
+    font-size: 15px;
+}
+
+ /* Additional Interactive Styles */
+
+.show {
+    animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border: none;
+    background: #ffc107;
+    color: black;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    display: none;
+    z-index: 999;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .bg-light {
+    background: #1a1a1a !important;
+}
+
+.dark-mode .navbar {
+    background: black !important;
+}
+
+@media(max-width:768px) {
+    .hero {
+        height: 70vh;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    #topBtn {
+        width: 45px;
+        height: 45px;
+    }
+}
